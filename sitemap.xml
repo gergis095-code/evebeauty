@@ -12,4 +12,52 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://evebeautyeg.com/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://evebeautyeg.com/ar/"/>
   </url>
+  <url>
+    <loc>https://evebeautyeg.com/hair/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evebeautyeg.com/hair/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://evebeautyeg.com/ar/hair/"/>
+  </url>
+  <url>
+    <loc>https://evebeautyeg.com/ar/hair/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evebeautyeg.com/hair/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://evebeautyeg.com/ar/hair/"/>
+  </url>
+  <url>
+    <loc>https://evebeautyeg.com/nails/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evebeautyeg.com/nails/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://evebeautyeg.com/ar/nails/"/>
+  </url>
+  <url>
+    <loc>https://evebeautyeg.com/ar/nails/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evebeautyeg.com/nails/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://evebeautyeg.com/ar/nails/"/>
+  </url>
+  <url>
+    <loc>https://evebeautyeg.com/skin/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evebeautyeg.com/skin/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://evebeautyeg.com/ar/skin/"/>
+  </url>
+  <url>
+    <loc>https://evebeautyeg.com/ar/skin/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evebeautyeg.com/skin/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://evebeautyeg.com/ar/skin/"/>
+  </url>
+  <url>
+    <loc>https://evebeautyeg.com/makeup/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evebeautyeg.com/makeup/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://evebeautyeg.com/ar/makeup/"/>
+  </url>
+  <url>
+    <loc>https://evebeautyeg.com/ar/makeup/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evebeautyeg.com/makeup/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://evebeautyeg.com/ar/makeup/"/>
+  </url>
 </urlset>
